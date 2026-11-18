@@ -4,6 +4,7 @@ import { useState, useEffect, useCallback, useRef, memo, useMemo } from 'react'
 import { PenLine } from 'lucide-react'
 import MemoSketch, { type Stroke } from './MemoSketch'
 import type { WorkoutTemplate } from '@/lib/api/workout-templates'
+import { toPasteSafe } from '@/lib/copy-text'
 import type { WorkoutLog } from '@/lib/api/workout-logs'
 import { upsertLog } from '@/lib/api/workout-logs'
 import WeightSetsInput, { type WeightSetsData } from './WeightSetsInput'
@@ -1229,7 +1230,7 @@ function WorkoutSectionInner({ section, templates, logs, date, onLogUpdate, disp
             <div className="space-y-2">
               <button
                 onClick={() => {
-                  navigator.clipboard.writeText(buildCopyText())
+                  navigator.clipboard.writeText(toPasteSafe(buildCopyText()))
                   setCopyMenuOpen(false)
                   showToast('복사됨')
                 }}
