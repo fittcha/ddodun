@@ -6,6 +6,7 @@ import type { WorkoutTemplate } from '@/lib/api/workout-templates'
 import type { WorkoutLog } from '@/lib/api/workout-logs'
 import type { DaySummary, DaySummaryBlock } from '@/lib/api/day-summaries'
 import { reconcileSummary } from '@/lib/day-summary'
+import { toPasteSafe } from '@/lib/copy-text'
 
 interface TodaySummaryProps {
   templates: WorkoutTemplate[]
@@ -54,7 +55,7 @@ export default function TodaySummary({ templates, logs, stored, onSave }: TodayS
   }
 
   function handleCopy() {
-    navigator.clipboard.writeText(displayText)
+    navigator.clipboard.writeText(toPasteSafe(displayText))
     setCopied(true)
     setTimeout(() => setCopied(false), 1500)
   }
