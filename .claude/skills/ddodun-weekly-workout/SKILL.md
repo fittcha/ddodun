@@ -1,6 +1,6 @@
 ---
 name: ddodun-weekly-workout
-description: Use when adding a new week of DDODUN CrossFit workout data from the coach's weekly image into Supabase — e.g. "6월 N주차 운동 데이터 넣어줘", importing the MON~FRI 운동 이미지 from exercise/ into the ddodun.workout_templates table. Project at /Users/chacha/lab/ddodun.
+description: Use when adding a new week of DDODUN CrossFit workout data from the coach's weekly image into Supabase — e.g. "6월 N주차 운동 데이터 넣어줘", importing the MON~FRI 운동 이미지 from exercise/ into the ddodun.workout_templates table. Project at /Users/chacha/arena/ddodun.
 ---
 
 # DDODUN Weekly Workout Import
@@ -21,7 +21,7 @@ generate SQL, run `validate.mjs`, then insert.
 - "6월 N주차 / N주차 운동 데이터(SQL) 넣어줘", a weekly image dropped in `exercise/`
 - Any request to add/import a week of MON~FRI workouts for the ddodun tracker
 
-## Key files (paths relative to repo root `/Users/chacha/lab/ddodun`)
+## Key files (paths relative to repo root `/Users/chacha/arena/ddodun`)
 
 | What | Path |
 |------|------|
